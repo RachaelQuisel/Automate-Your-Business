@@ -11,6 +11,17 @@ snips have each been cited in two or more workshops. See `CLAUDE.md` Step 1 and 
 
 Append-only. Newest at the bottom.
 
+**2026-12-01 note for the next merge:** this run discovered that an older, still-unmerged branch
+(`claude/hopeful-ramanujan-hvnwl8`, PR #5, "The 60-20-20 Build," already posted to Slack as
+"Workshop 08" on 2026-11-15) had independently archived the same 16 backlog Snipd episodes this
+run also archived (under different filenames) and had already built a workshop from the Tulsee
+Doshi episode (`1a1d690844e605f3`). Each scheduled run branches fresh off `main`, so an unmerged
+PR's archive/ledger state isn't visible to the next run — this caused real duplicate work. This
+run checked open PRs and Slack before building and picked a different, still-unused episode
+instead. **Whoever merges PR #5 and this branch should dedupe the two sets of
+`sources/snips/` files for the same 16 episodes (same content, different filenames) before
+either lands on `main`.**
+
 | Built | Show | Episode | Gmail message ID | Concept | Snips cited | Workshop |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-09-30 | Lenny's Podcast: Product | Why companies are becoming a series of loops \| Anish Acharya (a16z) | `1a0ca56e2e758bc1` | (pre-dates per-concept tracking) | 7 of 14 | `workshops/2026-09-30-the-loop-audit` |
@@ -18,7 +29,7 @@ Append-only. Newest at the bottom.
 | 2026-10-01 | Super Data Science: ML & AI | 1024: In Case You Missed It in August 2026 | `1a0a0b550e180e54` | (pre-dates per-concept tracking) | 10 of 11 | `workshops/2026-10-01-the-proof-audit` |
 | 2026-10-13 | Lenny's Podcast: Product | OpenAI's Head of ChatGPT: We're entering a new era of AI (again) \| Tibo Sottiaux | `1a10ca55f2a41555` | Standing Watch | 3 of 10 | `workshops/2026-10-13-the-standing-watch` |
 | 2026-10-15 | How I AI | Jev: 8 real use cases for the fastest, cheapest model I've ever used \| John Lindquist | `1a13a4c9edf357fa` | The Sorting Line | 5 of 11 | `workshops/2026-10-15-the-sorting-line` |
-| 2026-12-01 | Lenny's Podcast: Product | Why PMs are suddenly valuable again \| Tulsee Doshi (Head of Product, Gemini) | `1a1d690844e605f3` | The Twenty-Prompt Test | 3 of 13 | `workshops/2026-12-01-the-twenty-prompt-test` |
+| 2026-12-01 | How I AI | How OpenAI uses ChatGPT Sites (live at DevDay!) \| Kath Korevec (Product Lead) | `1a1428de2b7cb842` | AI Can Draft It. A Person Still Hits Send. | 1 of 11 | `workshops/2026-12-01-ai-can-draft-it-a-person-still-hits-send` |
 
 ## Episodes archived, with mining status
 
@@ -43,7 +54,7 @@ been built from it yet. This is what Step 3 scans each run — not just the newe
 | 2026-10-14 | Hard Fork | A.I. Agents: Cute, Cuddly and Maybe Catastrophically Dangerous? | `1a13a67652d6c529` | `2026-10-14-cute-cuddly-catastrophically-dangerous-agents.md` | Not yet mined — one strong theme (what you hand an agent the keys to), rest is macro AI-safety/policy |
 | 2026-10-14 | All-In with Chamath, Jason, Sacks & Friedberg | GPT-6 Hits AGI? Tech Euphoria 2.0, SF Mansion Shortage, NYC Bans AI in Schools & Venezuela Oil Deal | `1a13ab8e98d3325f` | `2026-10-14-gpt-6-agi-and-euphoria.md` | Not yet mined — mostly macro markets/policy/geopolitics; one usable theme (don't mistake a security bug for a rogue agent) |
 | 2026-10-14 | Lenny's Podcast: Product | How we restructured Airtable's entire org for AI \| Howie Liu (co-founder and CEO) | `1a13b0c5244fd560` | `2026-10-14-airtable-reorg-for-ai.md` | Not yet mined — 7+ themes identified (protect time to experiment, prototype not spec, low-hanging fruit first) |
-| 2026-10-16 | How I AI | How OpenAI uses ChatGPT Sites (live at DevDay!) \| Kath Korevec (Product Lead) | `1a1428de2b7cb842` | `2026-10-16-openai-chatgpt-sites.md` | Not yet mined — 7 themes identified; strong small-business-owner potential (quiet monitoring, personalized views, describe-your-data auto-connectors, scheduled personal automations, user-extensible skills) |
+| 2026-10-16 | How I AI | How OpenAI uses ChatGPT Sites (live at DevDay!) \| Kath Korevec (Product Lead) | `1a1428de2b7cb842` | `2026-10-16-openai-chatgpt-sites.md` | 1 workshop built (AI Can Draft It. A Person Still Hits Send.); 10 of 11 snips still at zero citations — 6 more themes identified for later (quiet monitoring, personalized views, describe-your-data auto-connectors, scheduled personal automations, user-extensible skills, fast iteration) |
 | 2026-10-20 | The Daily | Elizabeth Holmes and Nathan Fielder Keep Us Guessing | `1a15810d597376b5` | `2026-10-20-elizabeth-holmes-nathan-fielder.md` | Not yet mined — pure film/culture commentary, no business-owner angle, all themes low-actionability |
 | 2026-10-22 | Lenny's Podcast: Product | Why every company now needs to think and operate like a lab \| Josh Woodward (Google Labs, Gemini, AI Studio) | `1a1625cc1be7c21a` | `2026-10-22-operate-like-a-lab-team.md` | Not yet mined — 9 themes identified, 16 snips |
 | 2026-10-23 | Lenny's Podcast: Product | Inside the black box of AI: How AI models actually think \| Emmanuel Ameisen (Anthropic) | `1a16904879fcb5f0` | `2026-10-23-inside-black-box-ai.md` | Not yet mined — 8 themes identified, 23 snips |
@@ -59,7 +70,7 @@ been built from it yet. This is what Step 3 scans each run — not just the newe
 | 2026-11-09 | The a16z Show | The Health Interventions Actually Worth Your Time \| Justin Mares | `1a1bdc68b99c4286` | `2026-11-09-health-interventions-worth-time.md` | Not yet mined — only 2 snips in this email, both personal-health content, low business-owner actionability |
 | 2026-11-10 | Stuff You Missed in History Class | Anne of Brittany | `1a1c5125a6117812` | `2026-11-10-anne-of-brittany.md` | Not yet mined — pure history content, no business-owner angle, all themes low-actionability |
 | 2026-11-10 | The a16z Show | Inside Salesforce's $100 Billion M&A Playbook \| John Somorjai | `1a1c47cdc34bb565` | `2026-11-10-salesforce-ma-playbook.md` | Not yet mined — 9 themes identified, 9 snips |
-| 2026-11-13 | Lenny's Podcast: Product | Why PMs are suddenly valuable again \| Tulsee Doshi (Head of Product, Gemini) | `1a1d690844e605f3` | `2026-11-13-pms-suddenly-valuable-again.md` | 1 workshop built (The Twenty-Prompt Test); 10 of 13 snips still at zero citations |
+| 2026-11-13 | Lenny's Podcast: Product | Why PMs are suddenly valuable again \| Tulsee Doshi (Head of Product, Gemini) | `1a1d690844e605f3` | `2026-11-13-pms-suddenly-valuable-again.md` | Not yet mined on this branch — 7+ themes identified (judge the surprises not just the spec, safety as ongoing monitoring, the model's own UX, taste as scarce skill, build your own small eval before trusting a tool, the 60-20-20 scoping rule, make space to build the skill, one pilot task builds the habit, split data-gathering from judgment). **Note:** a separate, not-yet-merged branch/PR (`claude/hopeful-ramanujan-hvnwl8`, PR #5, "The 60-20-20 Build") already built and Slack-posted a workshop from this episode on 2026-11-15 — confirm that PR's status before building a second workshop here. |
 
 No episode above is exhausted by the 90%-used-twice rule — most haven't been touched at all.
 Runway for daily workshops is currently measured in dozens, not days.

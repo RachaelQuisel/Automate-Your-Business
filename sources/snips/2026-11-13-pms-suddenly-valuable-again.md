@@ -60,21 +60,21 @@ https://share.snipd.com/snip/0d67d231-fcd6-4140-985c-33290934cbee
 - Rate responses yourself first, especially multi-turn trajectories, to clarify what "good" means before scaling evaluation.
 
 https://share.snipd.com/snip/fc78141a-e331-4ace-9659-7b61b6834967
-**Used in:** 2026-12-01-the-twenty-prompt-test · **Theme:** Build your own small test before you trust it
+**Used in:** — · **Theme:** Build your own small test before you trust it
 
 ## 8. ANECDOTE — A Better Skin Tone Eval Changed Model Outcomes
 - Google replaced the six-tone Fitzpatrick scale after recognizing it poorly represented global skin tones and served a different healthcare purpose.
 - The ten-tone Monk scale improved evaluation and informed Pixel camera and image-generation work.
 
 https://share.snipd.com/snip/ae164e7b-e6fe-4b7d-a472-f253b3830e9c
-**Used in:** 2026-12-01-the-twenty-prompt-test · **Theme:** Build your own small test before you trust it
+**Used in:** — · **Theme:** Build your own small test before you trust it
 
 ## 9. INSIGHT — Evaluate The Whole Production Experience
 - Evaluating a model requires evaluating the entire user experience, including judges, filters, serving, and modality-specific qualities.
 - For audio, naturalness, tone, and inflection can change materially after serving even when the underlying model performs well.
 
 https://share.snipd.com/snip/f2492201-b507-4f02-a7ce-cc55bd8bb5d9
-**Used in:** 2026-12-01-the-twenty-prompt-test · **Theme:** Build your own small test before you trust it
+**Used in:** — · **Theme:** Build your own small test before you trust it
 
 ## 10. ADVICE — Use The 60-20-20 Rule For AI Products
 - Allocate roughly 60% of product functionality to what works now, 20% to capabilities nearly ready, and 20% to promising glimpses.
