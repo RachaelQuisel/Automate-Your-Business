@@ -11,6 +11,19 @@ snips have each been cited in two or more workshops. See `CLAUDE.md` Step 1 and 
 
 Append-only. Newest at the bottom.
 
+**2026-12-15 note for the next merge:** this run found two older, still-unmerged branches
+(PR #5 `claude/hopeful-ramanujan-hvnwl8`, "The 60-20-20 Build," Slack-posted as Workshop 08 on
+2026-11-15; PR #6 `claude/hopeful-ramanujan-g1eviw`, "AI Can Draft It. A Person Still Hits Send.,"
+Slack-posted as Workshop 09 on 2026-12-01) that had each independently archived
+`2026-11-10-anne-of-brittany.md`, a Salesforce M&A snips file, and a Tulsee Doshi "PMs valuable
+again" snips file — this run archived the same three episodes again today under its own
+filenames (`2026-11-10-anne-of-brittany.md` collides by name; the Salesforce and Doshi files use
+different names). No duplicate workshop was built from any of the three — today's workshop
+("The 10x Question") comes from a brand-new 2026-12-15 episode no other branch has touched.
+**Whoever merges should dedupe the `sources/snips/` files for these three episodes across PR #5,
+#6, and this branch before any of them lands on `main`,** and should check whether Workshop 08's
+Doshi citations need to be merged into whichever Doshi snips file survives.
+
 | Built | Show | Episode | Gmail message ID | Concept | Snips cited | Workshop |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-09-30 | Lenny's Podcast: Product | Why companies are becoming a series of loops \| Anish Acharya (a16z) | `1a0ca56e2e758bc1` | (pre-dates per-concept tracking) | 7 of 14 | `workshops/2026-09-30-the-loop-audit` |
