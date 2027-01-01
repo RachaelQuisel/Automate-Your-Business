@@ -32,6 +32,7 @@ Doshi citations need to be merged into whichever Doshi snips file survives.
 | 2026-10-13 | Lenny's Podcast: Product | OpenAI's Head of ChatGPT: We're entering a new era of AI (again) \| Tibo Sottiaux | `1a10ca55f2a41555` | Standing Watch | 3 of 10 | `workshops/2026-10-13-the-standing-watch` |
 | 2026-10-15 | How I AI | Jev: 8 real use cases for the fastest, cheapest model I've ever used \| John Lindquist | `1a13a4c9edf357fa` | The Sorting Line | 5 of 11 | `workshops/2026-10-15-the-sorting-line` |
 | 2026-12-15 | How I AI | How to turn Claude Code into your personal life operating system \| Hilary Gridley | `1a279b15941fc7ae` | The 10x Question (the 10x impact test + the learning-curve check for deciding what to automate) | 2 of 12 | `workshops/2026-12-15-the-10x-question` |
+| 2027-01-01 | How I AI | How to turn Claude Code into your personal life operating system \| Hilary Gridley | `1a279b15941fc7ae` | Run It Janky First (start with the jankiest workable version — capture by voice/photo, one AI chat, one plain list — and connect nothing until it passes a one-week graduation rule) | 5 of 12 (1, 2, 3, 6, 7) | `workshops/2027-01-01-start-janky-earn-complexity-later` |
 
 ## Episodes archived, with mining status
 
@@ -80,7 +81,21 @@ been built from it yet. This is what Step 3 scans each run — not just the newe
 | 2026-12-15 | Latent Space: The AI Engineer Podcast | How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero | `1a27941b85de6c57` | `2026-12-15-gemini-4-deepmind-frontier.md` | Not minable — deep model-training/alignment research, no owner-actionable content |
 | 2026-12-15 | The AI Daily Brief: Artificial Intelligence News and Analysis | How to Deslopify Your AI | `1a2796b34765090d` | `2026-12-15-deslopify-your-ai.md` | Not yet mined — 3 strong themes identified (protect the reader's time, teach AI your taste, build review checkpoints) |
 | 2026-12-15 | The a16z Show | Mark Hyman's Guide to Living Longer and Staying Strong | `1a2798724dcd629e` | `2026-12-15-mark-hyman-living-longer.md` | Not minable — personal health/longevity content, no AI/automation content |
-| 2026-12-15 | How I AI | How to turn Claude Code into your personal life operating system \| Hilary Gridley | `1a279b15941fc7ae` | `2026-12-15-claude-code-personal-life-os.md` | 1 workshop built (The 10x Question); 9 themes identified, 10 of 12 snips still at zero citations |
+| 2026-12-15 | How I AI | How to turn Claude Code into your personal life operating system \| Hilary Gridley | `1a279b15941fc7ae` | `2026-12-15-claude-code-personal-life-os.md` | 2 workshops built (The 10x Question; Run It Janky First); 7 of 12 snips cited once, 5 still at zero citations (4, 5, 10, 11, 12) |
+| 2026-12-16 | The Vergecast | The $8 million AI music scam | `1a280b801b11f94c` | `2026-12-16-8-million-ai-music-scam.md` | Not yet mined — mostly fraud journalism; 1–2 owner themes (fake activity hides in small amounts) |
+| 2026-12-16 | The Peter Attia Drive | #360 ‒ How to change your habits \| Charles Duhigg | `1a27c27f6da1c4e3` | `2026-12-16-how-to-change-your-habits.md` | Not yet mined — habit science; 2 themes with an automation angle (automated nudges and rewards, automate the small decisions) |
+| 2026-12-25 | Machine Gods | Which Chatbot Is the Best Secret Santa? + Updates on Jensen, Math and Meta | `1a2aca722c54db0d` | `2026-12-25-best-chatbot-secret-santa.md` | Not yet mined — 2 themes (get your business into AI recommendations, check that suggestions exist) |
+| 2026-12-25 | My First Million | 7 criminally overlooked ideas from Japan ft. Steph Smith | `1a2ac8a4f97d7687` | `2026-12-25-overlooked-ideas-from-japan.md` | Not yet mined — business ideas, little automation content |
+| 2026-12-25 | Dwarkesh Podcast | Responding to objections to recursive self-improvement | `1a2ac5469474f235` | `2026-12-25-objections-recursive-self-improvement.md` | Not yet mined — mostly AI-research macro; 2 themes (automate the 90%, keep the hard 10%; scope the job like a department) |
+| 2026-12-26 | Big Technology Podcast | 2026 In Review: It Really Was The Year Of Agents! | `1a2b179d81db8d8b` | `2026-12-26-2026-year-of-agents.md` | Not yet mined — mostly low actionability; 1–2 themes (describe the job in plain English) |
+| 2026-12-26 | Hard Fork | The Chips at the Center of Everything | `1a2b160d067be63d` | `2026-12-26-chips-center-of-everything.md` | Not minable for this audience — chip industry; weak single-supplier-risk theme only |
+| 2026-12-26 | Lenny's Podcast: Product | A grounding conversation on what AI is not changing \| Jeff Patton | `1a2b18939e557d66` | `2026-12-26-what-ai-is-not-changing.md` | Not yet mined — strong; 5+ themes (diagnose before you automate, one shared glossary for people and agents) |
+| 2026-12-26 | The AI Daily Brief | The AI Gap Is Becoming a Chasm | `1a2b19703a885305` | `2026-12-26-ai-gap-becoming-chasm.md` | Not yet mined — strong (spending caps for agents, cheapest model that works) |
+| 2026-12-26 | The a16z Show | The Path to AGI Runs Through the Enterprise \| OpenAI's Ronnie Chatterji | `1a2b1dbaf52697e1` | `2026-12-26-agi-through-the-enterprise.md` | Not yet mined — 2+ themes (count the fix-up time, go deep on a few workflows) |
+| 2026-12-26 | David Senra | The Future of Software & The Power Of One Person \| DHH & Tobi Lütke | `1a2b3169a1801555` | `2026-12-26-dhh-tobi-power-one-person.md` | Not yet mined — 2+ themes (hand AI the problem not the steps, the owner can build the prototype) |
+| 2026-12-26 | The Vergecast | Files are over. All you need are URLs | `1a2b3772a6519c15` | `2026-12-26-files-over-urls.md` | Not yet mined — 2 themes (small throwaway tools, anyone with the link has it) |
+| 2026-12-26 | Lenny's Podcast: Product | Google is cooking: Inside DeepMind's non-stop push to win the frontier | `1a2b391885bc1aa1` | `2026-12-26-google-deepmind-frontier-push.md` | Not yet mined — 2 themes (sort complaints into a fix list, turn good taste into a checklist) |
+| 2026-12-26 | The a16z Show | From Xbox to Roblox: The New Rules of Consumer AI | `1a2b4978a11f5ce9` | `2026-12-26-xbox-to-roblox-consumer-ai.md` | Not yet mined — 2 themes (ask for customer data only when it helps, judge an assistant by time given back) |
 
 No episode above is exhausted by the 90%-used-twice rule — most haven't been touched at all.
 Runway for daily workshops is currently measured in dozens, not days.
@@ -92,3 +107,11 @@ all previously unarchived). Roughly 176 older threads remain unfetched and unarc
 runs should keep paging backward through Gmail search results (using `pageToken`) until the
 remaining backlog is archived, per Step 2's instruction to archive every new email regardless of
 whether it's today's pick.
+
+**Note (2027-01-01):** this run's branch is stacked on PR #7 (`claude/hopeful-ramanujan-msgims`),
+because PR #7 had already archived the Hilary Gridley episode and the Dec 10–15 emails but is not
+merged yet. Building on top of it avoided a second copy of those files. Merge PR #7 before this
+one. This run archived the 14 Snipd emails dated 2026-12-16 through 2026-12-26 that sit on the
+first page of the Gmail search. The Gmail search still estimates about 201 threads, so pages 2 and
+later (older than 2026-11-10) are still not archived. PRs #5 and #6 cover part of that older
+range.
