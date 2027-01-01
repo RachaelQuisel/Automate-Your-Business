@@ -18,21 +18,21 @@ snip; a snip can appear in more than one workshop, so this becomes a list as it 
 - As a new mom with fractured attention, she wants reclaimed time for meaningful work and leisure, not maintaining dashboards, prompts, or workflows.
 
 https://share.snipd.com/snip/ad2f12ab-199b-45bf-928e-647f9ebacbb4
-**Used in:** — · **Theme:** Start Jankier Than You Think
+**Used in:** 2027-01-01-start-janky-earn-complexity-later · **Theme:** Start Jankier Than You Think
 
 ## 2. ADVICE — Use Back Tap Dictation for Instant Task Capture
 - Capture tasks with the lowest possible friction before adding AI.
 - Hilary Gridley uses an iPhone back-tap shortcut that opens dictation from the lock screen, so she can instantly say things like reschedule pediatrician appointment.
 
 https://share.snipd.com/snip/6a77ecdb-5a22-425c-aaad-b7137ca374ee
-**Used in:** — · **Theme:** Lowest-Friction Capture
+**Used in:** 2027-01-01-start-janky-earn-complexity-later · **Theme:** Lowest-Friction Capture
 
 ## 3. INSIGHT — Let Claude Run the Filing Cabinet
 - Claude becomes more useful when it manages plain text files in the background instead of forcing you into a visible productivity system.
 - Hilary Gridley stores reminders in a markdown file inside one folder, lets Claude organize categories, and rarely opens the file herself.
 
 https://share.snipd.com/snip/66150e29-9490-4c24-9531-5c6265cb84aa
-**Used in:** — · **Theme:** Let the Tool Hold the System, Not You
+**Used in:** 2027-01-01-start-janky-earn-complexity-later · **Theme:** Let the Tool Hold the System, Not You
 
 ## 4. INSIGHT — Observed Preferences Beat Aspirational Settings
 - AI scheduling improves when preferences come from observed behavior rather than from aspirational self-descriptions.
@@ -53,14 +53,14 @@ https://share.snipd.com/snip/93ed95aa-f65c-4e3c-8ad4-32071ea67bb4
 - Claude logs what she planned versus what she actually did in a daily markdown note, then surfaces gaps like weak timeboxing or crowded-out writing.
 
 https://share.snipd.com/snip/69e6addd-9eec-4bac-b55d-8f97a825f52e
-**Used in:** — · **Theme:** Narrate Instead of Integrate
+**Used in:** 2027-01-01-start-janky-earn-complexity-later · **Theme:** Narrate Instead of Integrate
 
 ## 7. ADVICE — Earn Complexity Only After a Workflow Works
 - Start with the jankiest workable version of an AI workflow and add complexity only after it proves valuable.
 - Hilary Gridley tests ideas with screenshots, dictation, and manual narration first, because many workflows fail and broken integrations create double waste.
 
 https://share.snipd.com/snip/57b72d43-7b3e-45a2-af65-212296873056
-**Used in:** — · **Theme:** Start Jankier Than You Think
+**Used in:** 2027-01-01-start-janky-earn-complexity-later · **Theme:** Start Jankier Than You Think
 
 ## 8. INSIGHT — The 10x Impact Test for Choosing Automation
 - Hilary Gridley decides what to automate by asking whether being ten times better at a task would create ten times the impact.
